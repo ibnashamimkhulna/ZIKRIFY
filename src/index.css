@@ -2953,6 +2953,82 @@ body[data-quran-font="naskh"] {
 }
 
 /* ============================================================
+   BLUETOOTH 6.0 & PRO AUDIO DIRECT PIPELINE STYLING
+   ============================================================ */
+.bt-pro-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 6px 0 10px;
+  padding: 0 2px;
+}
+
+.bt-pro-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-size: 11.5px;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(124, 92, 230, 0.08);
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.bt-pro-badge:hover,
+.bt-pro-badge:active {
+  border-color: var(--pri);
+  background: var(--soft);
+}
+
+.bt-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 99px;
+  background: #10B981;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: btPulse 2s infinite;
+}
+
+@keyframes btPulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
+.bt-icon {
+  font-size: 13px;
+}
+
+.bt-text b {
+  color: var(--pri);
+  font-weight: 700;
+}
+
+.bt-switch-tag {
+  font-size: 10.5px;
+  color: var(--mut);
+  background: var(--bg);
+  padding: 2px 6px;
+  border-radius: 6px;
+  margin-left: 2px;
+}
+
+/* ============================================================
    AYAH QUOTE CARD MODAL (FEATURE গ)
    ============================================================ */
 .quote-modal-backdrop {
